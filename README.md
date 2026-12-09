@@ -1,10 +1,10 @@
 # Twins Burgers
 
-Sitio de pedidos para retirar de Twins Burgers (Palm Beach, Gold Coast) y panel del local.
+Sitio con el menú de Twins Burgers (Palm Beach, Gold Coast). Desde diciembre 2026 el sitio es solo para ver el menú: ya no hay pedidos online ni Order pickup.
 
 | Archivo | Para quién | Qué hace |
 | --- | --- | --- |
-| `index.html` | Clientes | Menú y pedido para retirar. El pedido se guarda en Supabase y el cliente ve el estado en vivo. |
+| `index.html` | Clientes | Menú, horario y ubicación. Lee de Supabase los productos agotados y el horario (`store_status`). |
 | `panel.html` | Dueño y cocina | Pedidos en vivo con aviso de sonido y estados (Aceptar → Listo → Retirado). El dueño también ve Ventas y la comisión. Se entra con correo y contraseña. |
 
 ## Base de datos (Supabase, proyecto TwinsBurgers)
